@@ -1,8 +1,7 @@
 #include <stdio.h>
 #include "knn.h"
 
-int main(void)
-{
+int main(void) {
     KNearestNeighbors();
     return 0;
 }
