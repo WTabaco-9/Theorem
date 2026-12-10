@@ -29,8 +29,8 @@ float KNeighborsClassifier(float train_X, float train_Y, unsigned int k, char *m
 }
 
 float Euclidean(float p_X1, float p_Y1, float q_X2, float q_Y2) {
-    auto value1 = Subtract(q_X2, p_X1);
-    auto value2 = Subtract(q_Y2, p_Y1); 
+    float value1 = Subtract(q_X2, p_X1);
+    float value2 = Subtract(q_Y2, p_Y1); 
     
     float d = sqrt(pow((value1), 2) + pow((value2), 2));
     return d;
